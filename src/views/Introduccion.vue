@@ -7,7 +7,7 @@
           span
             i.fas.fa-info
         h1 Introducción
-      p.mb-5 El componente formativo “Servicio al cliente y normativa” permite comprender la importancia del servicio como elemento estratégico dentro de las organizaciones modernas. En un entorno empresarial cada vez más competitivo, la satisfacción del cliente se convierte en un factor determinante para fortalecer la imagen institucional, generar fidelización y garantizar relaciones sostenibles con los usuarios.
+      p.mb-5 El componente formativo “Conceptos de servicio al cliente y normativa” permite comprender la importancia del servicio como elemento estratégico dentro de las organizaciones modernas. En un entorno empresarial cada vez más competitivo, la satisfacción del cliente se convierte en un factor determinante para fortalecer la imagen institucional, generar fidelización y garantizar relaciones sostenibles con los usuarios.
       .row.justify-content-center.align-items-center
         .col-xl.mb-4.mb-lg-0
           .box___style_1(data-aos="fade-right")

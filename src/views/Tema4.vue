@@ -473,7 +473,7 @@
                 img(src='@/assets/curso/temas/img130.png', alt='' style="max-width: 350px").m-auto
           Separador
           #t_4_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-            h2 4.5 GTC ISO 10004, proceso de medición y medición de la satisfacción
+            h2 4.5 GTC ISO 10004, proceso de seguimiento y medición de la satisfacción del cliente
       p.mb-5 Conforme se presenta a continuación, se conocerán los elementos fundamentales de la norma GTC-ISO 10004:2019.
       .row.align-items-center.mb-5
         .col-xl-auto(data-aos="fade-right")

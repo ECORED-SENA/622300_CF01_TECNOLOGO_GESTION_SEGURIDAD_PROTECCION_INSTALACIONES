@@ -56,8 +56,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 2,
@@ -88,7 +87,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 3,
@@ -119,7 +118,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 4,
@@ -150,7 +149,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 5,
@@ -181,7 +180,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 6,
@@ -212,7 +211,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 7,
@@ -243,7 +242,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 8,
@@ -273,7 +272,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 9,
@@ -304,7 +303,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 10,
@@ -335,7 +334,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 11,
@@ -366,7 +365,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 12,
@@ -397,7 +396,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 13,
@@ -428,7 +427,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 14,
@@ -459,7 +458,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 15,
@@ -490,7 +489,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 16,
@@ -521,7 +520,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 17,
@@ -552,7 +551,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 18,
@@ -583,7 +582,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 19,
@@ -614,7 +613,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
         {
           id: 20,
@@ -645,7 +644,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta es incorrecta',
         },
       ],
       mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',

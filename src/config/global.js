@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Conceptos de servicio al cliente y normativa',
     Description:
-      'El componente formativo “Servicio al cliente y normativa” desarrolla conocimientos relacionados con cultura de servicio, atención al cliente, normativa de calidad, protección de datos y legislación del consumidor. Fortalece competencias orientadas a la satisfacción del cliente, la comunicación organizacional y la aplicación de estándares de calidad en entornos empresariales y de servicio.',
+      'El componente formativo “Conceptos de servicio al cliente y normativa” desarrolla conocimientos relacionados con cultura de servicio, atención al cliente, normativa de calidad, protección de datos y legislación del consumidor. Fortalece competencias orientadas a la satisfacción del cliente, la comunicación organizacional y la aplicación de estándares de calidad en entornos empresariales y de servicio.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
